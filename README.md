@@ -135,10 +135,10 @@ Keamanan dasar yang sudah diterapkan: password di-hash (`password_hash`), token 
 
 ### Langkah
 
-1. **Unduh projek ini.** Klik tombol hijau **Code → Download ZIP** di halaman GitHub, lalu ekstrak. Ganti nama folder hasil ekstrak (misalnya `medshare-main`) menjadi `medshare`.
+1. **Unduh projek ini.** Klik tombol hijau **Code → Download ZIP** di halaman GitHub, lalu ekstrak. Ganti nama folder hasil ekstrak (`MedShare-main`) menjadi `medshare`.
    Atau dengan Git:
    ```bash
-   git clone https://github.com/<username>/medshare.git
+   git clone https://github.com/ZahraHakim009/MedShare.git
    ```
 
 2. **Pindahkan folder** `medshare` ke `C:\xampp\htdocs\` (Mac: `/Applications/XAMPP/htdocs/`).
