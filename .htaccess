@@ -1,0 +1,3 @@
+<FilesMatch "^(config|setup)\.php$">
+  Require local
+</FilesMatch>
